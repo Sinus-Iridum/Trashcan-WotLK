@@ -1,0 +1,5 @@
+Trashcan v1.01.000
+
+- Adds a bright red Trashcan marker to GameTooltip when the hovered item is.
+- Adds the same marker to ItemRefTooltip for clicked item links in chat.
+- Guards against duplicate marker lines when OnTooltipSetItem fires repeatedly.

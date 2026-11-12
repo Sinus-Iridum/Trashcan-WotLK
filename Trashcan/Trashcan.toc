@@ -1,0 +1,31 @@
+## X-GitHub-Repository: https://github.com/Sinus-Iridum/Trashcan-WotLK
+## X-GitHub: https://github.com/Sinus-Iridum
+## Interface: 40000
+## Title: Trashcan
+## Version: r31
+## Notes: Atuomatically DELETE junk. (No, you really don't need it!!)
+## Author: Peachtree YellowJacket (re-write and GUI and merchant by MSaint)
+## eMail:
+## URL: http://wow.curseforge.com/addons/trashcan/
+## SavedVariablesPerCharacter: TrashcanDB
+## X-Curse-Packaged-Version: r31
+## X-Curse-Project-Name: Trashcan
+## X-Curse-Project-ID: trashcan
+## X-Curse-Repository-ID: wow/trashcan/mainline
+## X-Fork-Version: 1.03.001
+## X-TrashcanBuild: WotLK 3.3.5a v1.03.001
+## X-Fork-Author: Sinus_Iridum
+## X-Maintainer: Sinus_Iridum
+## X-Original-Version: r31
+## X-Original-Author: Peachtree YellowJacket (re-write and GUI and merchant by MSaint)
+## X-Original-Interface: 40000
+
+libs\LibStub\LibStub.lua
+libs\CallbackHandler-1.0\CallbackHandler-1.0.xml
+libs\AceGUI-3.0\AceGUI-3.0.xml
+libs\AceConfig-3.0\AceConfig-3.0.xml
+libs\MSAceWidgets\MSAceWidgets.xml
+
+tcmerchant.lua
+tcoptions.lua
+trashcan.lua

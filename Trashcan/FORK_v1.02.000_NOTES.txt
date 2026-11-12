@@ -1,0 +1,18 @@
+Trashcan fork v1.02.000
+
+Forked from original Trashcan r31.
+Maintainer: Sinus_Iridum
+
+Changes:
+- Added configurable trash-list tooltip indicator settings.
+- Tooltip label text can now be edited in Trashcan's Configuration tab.
+- Tooltip text color can now be selected with AceConfig's color picker.
+- Added a Show red-X icon toggle.
+- Added a Reset tooltip marker button restoring the default text/icon/bright-red color.
+- Existing users inherit safe defaults without requiring SavedVariables migration.
+- Preserves the original TOC Version (r31) and Interface (40000); fork version is tracked separately.
+
+Includes earlier fork fixes:
+- Nil-safe uncached-item handling in MSItemSelectList.
+- Nil-safe Trash List selection/removal.
+- Tooltip marker for trash-listed items in GameTooltip and ItemRefTooltip.

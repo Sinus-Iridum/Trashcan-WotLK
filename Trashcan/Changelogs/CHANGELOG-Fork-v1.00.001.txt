@@ -1,0 +1,5 @@
+Trashcan v1.00.001
+
+- ItemSelectList rows now retain their selection key even if GetItemInfo() has not.
+- Trash-list selection callback ignores a nil key defensively and uses tostring().
+- Invalid/uncached item removal messaging no longer concatenates a nil item name.

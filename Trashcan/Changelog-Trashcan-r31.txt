@@ -1,0 +1,13 @@
+------------------------------------------------------------------------
+r31 | msaint | 2011-11-09 16:22:52 +0000 (Wed, 09 Nov 2011) | 1 line
+Changed paths:
+   M /trunk/trashcan.lua
+
+Added a guaranteed delay after loot closed before checking inventory and destroying junk.
+------------------------------------------------------------------------
+r30 | msaint | 2011-11-09 16:17:30 +0000 (Wed, 09 Nov 2011) | 1 line
+Changed paths:
+   M /trunk/trashcan.lua
+
+Canceled previously scheduled destroys when a new one is one is scheduled.
+------------------------------------------------------------------------

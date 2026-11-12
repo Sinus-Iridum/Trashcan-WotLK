@@ -1,0 +1,32 @@
+Trashcan fork v1.03.000
+
+Fork source provenance: original r31 package.
+Public fork author / maintainer: Sinus_Iridum.
+
+This release reconstructs the functional upstream changes documented after r31
+through the r42 trunk that was later tagged as 2.24R. The genuine r42/r43 source
+package has not been recovered, so these changes are explicitly a reconstruction,
+not a claim that this archive contains MSaint's byte-for-byte 2.24R source.
+
+Reconstructed upstream maintenance:
+- r37 intent: replaced the fragile timed-event queue with a dense, stable-id
+  timer queue that remains valid when callbacks add/cancel timers. This removes
+  the r31 sparse-table/ipairs/#queue failure mode that could strand timers.
+- r39: removed Trashcan.xml and moved frame initialization into Lua.
+- r39: Clear History now resets Count, Value, SoldCount, and SoldValue.
+- r41 intent: no obsolete WowAce packager-token rewrite was introduced. Original
+  compatibility-facing TOC metadata remains preserved under the fork convention.
+- r42: specialised profession-bag free slots are excluded from the general free
+  inventory count used by Trashcan's MinFree destruction threshold.
+- r43: the historical changelog says this only tagged trunk r42 as 2.24R, so no
+  additional functional change is reconstructed for r43.
+
+Existing fork work retained:
+- uncached item-list nil safety
+- trash-list selection/removal nil-key fixes
+- item tooltip trash-list indicator
+- configurable tooltip label, icon, and color
+
+TOC compatibility convention:
+- Standard ## Version remains the original r31 value.
+- Fork version is stored separately as ## X-Fork-Version: 1.03.000.

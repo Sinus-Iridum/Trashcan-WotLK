@@ -1,0 +1,4 @@
+Trashcan r31
+
+- Added a guaranteed delay after loot closed before checking inventory and destroying
+  junk.

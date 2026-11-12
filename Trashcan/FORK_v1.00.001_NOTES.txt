@@ -1,0 +1,11 @@
+Trashcan fork v1.00.001 - Sinus_Iridum
+
+Hotfix for trash-list selection with uncached/invalid item data:
+- ItemSelectList rows now retain their selection key even if GetItemInfo() has not
+  produced a texture/name yet.
+- Trash-list selection callback ignores a nil key defensively and uses tostring()
+  for debug output.
+- Invalid/uncached item removal messaging no longer concatenates a nil item name.
+
+Original addon metadata is preserved. The standard TOC Version remains r31;
+this fork's version is stored in X-Fork-Version.

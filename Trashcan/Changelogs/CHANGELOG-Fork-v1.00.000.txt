@@ -1,0 +1,5 @@
+Trashcan v1.00.000
+
+- Added ## X-Fork-Version: 1.00.000.
+- Added Sinus_Iridum as fork author/maintainer.
+- Added verified original version/author/interface metadata.

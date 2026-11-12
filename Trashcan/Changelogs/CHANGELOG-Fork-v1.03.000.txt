@@ -1,0 +1,3 @@
+Trashcan v1.03.000
+
+- Rebuilt the pending item queue and made clearing history reset the recorded totals.

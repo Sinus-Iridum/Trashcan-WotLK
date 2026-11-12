@@ -1,0 +1,3 @@
+Trashcan r41
+
+- Corrected file version and date substitutions.

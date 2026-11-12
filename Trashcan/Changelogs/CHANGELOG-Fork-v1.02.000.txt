@@ -1,0 +1,6 @@
+Trashcan v1.02.000
+
+- Added configurable trash-list tooltip indicator settings.
+- Added a Show red-X icon toggle.
+- Added a Reset tooltip marker button restoring the default text/icon/bright-red
+  color.

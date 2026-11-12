@@ -1,0 +1,38 @@
+------------------------------------------------------------------------
+r43 | msaint | 2012-04-08 18:00:48 +0000 (Sun, 08 Apr 2012) | 1 line
+Changed paths:
+   A /tags/2.24R (from /trunk:42)
+
+Tagging as 2.24R
+------------------------------------------------------------------------
+r42 | msaint | 2012-04-08 17:52:38 +0000 (Sun, 08 Apr 2012) | 1 line
+Changed paths:
+   M /trunk/trashcan.lua
+
+No longer counts space in trade skill bags as free space.
+------------------------------------------------------------------------
+r41 | msaint | 2012-04-03 11:04:31 +0000 (Tue, 03 Apr 2012) | 1 line
+Changed paths:
+   M /trunk/Trashcan.toc
+   M /trunk/tcmerchant.lua
+   M /trunk/tcoptions.lua
+   M /trunk/trashcan.lua
+
+Corrected file version and date substitutions.
+------------------------------------------------------------------------
+r39 | msaint | 2012-03-31 14:35:22 +0000 (Sat, 31 Mar 2012) | 1 line
+Changed paths:
+   M /trunk/Trashcan.toc
+   D /trunk/Trashcan.xml
+   M /trunk/tcoptions.lua
+   M /trunk/trashcan.lua
+
+Corrected startup bug due to not updating trashcan.xml in previous commit.  Have now completely removed it.  Also changed "Clear History" to also clear the count of items destroyed and sold, not only the value.
+------------------------------------------------------------------------
+r37 | msaint | 2012-03-29 18:47:41 +0000 (Thu, 29 Mar 2012) | 1 line
+Changed paths:
+   M /trunk/tcmerchant.lua
+   M /trunk/trashcan.lua
+
+Updated event handling code. The former version had a bug which had not been seen or reported, but was there. Replaced with a newer version I developed for another addon.
+------------------------------------------------------------------------

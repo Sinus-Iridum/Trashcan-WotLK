@@ -1,0 +1,18 @@
+Trashcan fork v1.01.000
+Maintainer: Sinus_Iridum
+Forked from: r31
+
+Feature: Trash-list tooltip indicator
+
+- Adds a bright red Trashcan marker to GameTooltip when the hovered item is
+  present in Trashcan's explicit TrashList.
+- Adds the same marker to ItemRefTooltip for clicked item links in chat.
+- Uses the item ID embedded in the tooltip hyperlink and compares it against
+  TrashcanDB.TrashList values, avoiding a dependency on GetItemInfo cache state.
+- Uses an existing Blizzard UI texture (UI-GroupLoot-Pass-Up) as the red icon;
+  no additional art assets are required.
+- Guards against duplicate marker lines when OnTooltipSetItem fires repeatedly.
+
+Compatibility metadata policy:
+- Original standard TOC Version remains r31.
+- Fork version is stored separately as X-Fork-Version: 1.01.000.

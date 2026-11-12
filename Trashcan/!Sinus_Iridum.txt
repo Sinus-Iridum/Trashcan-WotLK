@@ -1,0 +1,55 @@
+Trashcan for WoW 3.3.5a
+Maintainer: Sinus_Iridum
+GitHub profile: https://github.com/Sinus-Iridum
+Project page: https://github.com/Sinus-Iridum/Trashcan-WotLK
+
+v1.03.001
+- Added the full release history and the missing per-version changelogs.
+- Updated the release version and maintainer links.
+
+v1.03.000
+- Rebuilt the pending item queue and made clearing history reset the recorded totals.
+
+v1.02.000
+- Added configurable trash-list tooltip indicator settings.
+- Added a Show red-X icon toggle.
+- Added a Reset tooltip marker button restoring the default text/icon/bright-red
+  color.
+
+v1.01.000
+- Adds a bright red Trashcan marker to GameTooltip when the hovered item is.
+- Adds the same marker to ItemRefTooltip for clicked item links in chat.
+- Guards against duplicate marker lines when OnTooltipSetItem fires repeatedly.
+
+v1.00.001
+- ItemSelectList rows now retain their selection key even if GetItemInfo() has not.
+- Trash-list selection callback ignores a nil key defensively and uses tostring().
+- Invalid/uncached item removal messaging no longer concatenates a nil item name.
+
+v1.00.000
+- Added ## X-Fork-Version: 1.00.000.
+- Added Sinus_Iridum as fork author/maintainer.
+- Added verified original version/author/interface metadata.
+
+r43
+- Release details unavailable.
+
+r42
+- Release details unavailable.
+
+r41
+- Corrected file version and date substitutions.
+
+r39
+- Corrected startup bug due to not updating trashcan.xml in previous commit.
+
+r37
+- Updated event handling code.
+
+r31
+- Added a guaranteed delay after loot closed before checking inventory and destroying
+  junk.
+
+r30
+- Release details unavailable.
+
